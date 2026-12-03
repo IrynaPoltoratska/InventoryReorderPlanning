@@ -1,0 +1,9 @@
+pandas
+numpy
+scipy
+openpyxl
+matplotlib
+playwright
+python-docx
+Pillow
+pytest
