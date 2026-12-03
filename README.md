@@ -1,9 +1,5 @@
 # План дозамовлення складу (Inventory Reorder Planning)
 
-Розв'язок відкритого практичного завдання: Philip Bachas-Daunert,
-https://github.com/hihipy/data-analyst-assessments (CC BY-NC-SA 4.0). Дані синтетичні.
-Виконано з допомогою ШІ, див. output/ai_use_log.docx.
-
 ## Потік даних
 input/*.xlsx -> Python (pandas) -> SQLite (sql/*.sql) -> розрахунки (src/plan.py) -> output/reorder_plan.xlsx
 
