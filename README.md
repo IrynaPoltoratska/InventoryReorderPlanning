@@ -48,6 +48,3 @@ Run tests:
 ```bash
 python -m pytest
 ```
-
-## Data source
-Synthetic dataset by Philip Bachas-Daunert, [data-analyst-assessments](https://github.com/hihipy/data-analyst-assessments), [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/).
